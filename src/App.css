@@ -1,0 +1,122 @@
+/* Base Styling */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  color: #1f2937;
+  display: flex;
+  justify-content: center;
+}
+
+/* Main Container */
+.container {
+  width: 100%;
+  max-width: 1000px;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* Heading */
+h1 {
+  font-size: 34px;
+  margin-bottom: 25px;
+  color: #111827;
+}
+
+/* Top Section */
+.top-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+/* Search Input */
+.search-input {
+  padding: 12px 16px;
+  width: 320px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.search-input:focus {
+  border-color: #2563eb;
+}
+
+/* Registered Count */
+h2 {
+  font-weight: 500;
+  color: #374151;
+  margin: 0;
+}
+
+/* Card Grid */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* Card */
+.card {
+  background-color: #ffffff;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: left;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  font-size: 17px;
+  margin-bottom: 12px;
+  color: #111827;
+}
+
+.card p {
+  font-size: 14px;
+  margin: 6px 0;
+  color: #4b5563;
+}
+
+/* Button Base */
+.btn {
+  margin-top: 18px;
+  padding: 9px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  color: white;
+}
+
+/* Register Button (Blue) */
+.register {
+  background-color: #2563eb;
+}
+
+.register:hover {
+  background-color: #1d4ed8;
+}
+
+/* Registered Button (Green) */
+.registered {
+  background-color: #16a34a;
+}
+
+.registered:hover {
+  background-color: #15803d;
+}
